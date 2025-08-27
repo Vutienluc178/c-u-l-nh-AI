@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trình Tạo Prompt Lập Trình</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-2px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- Header -->
+    <div class="gradient-bg text-white py-8">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl font-bold text-center mb-2">🚀 Trình Tạo Prompt Lập Trình</h1>
+            <p class="text-center text-blue-100 text-lg">Tạo prompt chuyên nghiệp cho mọi dự án lập trình</p>
+        </div>
+    </div>
+
+    <div class="container mx-auto px-4 py-8">
+        <!-- Framework Guide -->
+        <div class="bg-white rounded-xl shadow-lg p-6 mb-8 card-hover">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4 flex items-center">
+                🏗️ <span class="ml-2">Khung Chuẩn Cho Prompt Lập Trình</span>
+            </h2>
+            <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-500">
+                <div class="space-y-3 text-gray-700">
+                    <p><strong class="text-blue-600">Vai trò:</strong> [AI đóng vai gì? Lập trình viên web, mobile, AI, fullstack…]</p>
+                    <p><strong class="text-blue-600">Ngữ cảnh:</strong> [Mục tiêu app/web, đối tượng sử dụng]</p>
+                    <p><strong class="text-blue-600">Nhiệm vụ:</strong> [Yêu cầu cụ thể: viết code, kiến trúc, tối ưu…]</p>
+                    <p><strong class="text-blue-600">Ràng buộc:</strong> [Ngôn ngữ, framework, độ tối ưu, có chú thích code…]</p>
+                    <p><strong class="text-blue-600">Đầu ra:</strong> [Code, hướng dẫn, file JSON, HTML, React component…]</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Template Selection -->
+        <div class="bg-white rounded-xl shadow-lg p-6 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                🔟 <span class="ml-2">Chọn Mẫu Prompt & Tác Dụng</span>
+            </h2>
+            
+            <!-- Description Section -->
+            <div class="bg-gradient-to-r from-blue-50 to-indigo-50 p-6 rounded-lg mb-6 border border-blue-200">
+                <h3 class="text-lg font-semibold text-gray-800 mb-4">📚 Tác Dụng Của Từng Mẫu Prompt:</h3>
+                <div class="grid md:grid-cols-2 gap-4 text-sm">
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <span class="bg-blue-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold mr-3 mt-0.5">1</span>
+                            <div>
+                                <strong class="text-blue-700">Web Cơ bản:</strong> Tạo website tương tác với React, phù hợp cho quiz, form, landing page
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="bg-green-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold mr-3 mt-0.5">2</span>
+                            <div>
+                                <strong class="text-green-700">Backend API:</strong> Xây dựng server xử lý dữ liệu, kết nối database, quản lý người dùng
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="bg-purple-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold mr-3 mt-0.5">3</span>
+                            <div>
+                                <strong class="text-purple-700">Mobile App:</strong> Phát triển ứng dụng di động đa nền tảng với Flutter
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold mr-3 mt-0.5">4</span>
+                            <div>
+                                <strong class="text-red-700">Database:</strong> Thiết kế cơ sở dữ liệu, tối ưu hiệu suất, quản lý quan hệ bảng
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="bg-yellow-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold mr-3 mt-0.5">5</span>
+                            <div>
+                                <strong class="text-yellow-700">AI/ML:</strong> Tích hợp trí tuệ nhân tạo, chatbot, xử lý ngôn ngữ tự nhiên
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <span class="bg-indigo-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold mr-3 mt-0.5">6</span>
+                            <div>
+                                <strong class="text-indigo-700">Svelte Web:</strong> Website hiện đại, nhanh, tối ưu SEO với SvelteKit
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="bg-pink-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold mr-3 mt-0.5">7</span>
+                            <div>
+                                <strong class="text-pink-700">UI/UX:</strong> Thiết kế giao diện đẹp, responsive, trải nghiệm người dùng tốt
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="bg-teal-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold mr-3 mt-0.5">8</span>
+                            <div>
+                                <strong class="text-teal-700">Desktop App:</strong> Ứng dụng máy tính để bàn, quản lý dữ liệu offline
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="bg-orange-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold mr-3 mt-0.5">9</span>
+                            <div>
+                                <strong class="text-orange-700">Fullstack:</strong> Hệ thống hoàn chỉnh từ giao diện đến database
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="bg-gray-600 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold mr-3 mt-0.5">10</span>
+                            <div>
+                                <strong class="text-gray-700">Automation:</strong> Tự động hóa công việc, xử lý file, báo cáo tự động
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
+                <button onclick="selectTemplate(0)" class="template-btn bg-gradient-to-r from-blue-500 to-blue-600 text-white p-4 rounded-lg hover:from-blue-600 hover:to-blue-700 transition-all duration-300 text-left">
+                    <div class="font-semibold">1. Ứng dụng Web Cơ bản</div>
+                    <div class="text-sm opacity-90">React + Tailwind</div>
+                </button>
+                
+                <button onclick="selectTemplate(1)" class="template-btn bg-gradient-to-r from-green-500 to-green-600 text-white p-4 rounded-lg hover:from-green-600 hover:to-green-700 transition-all duration-300 text-left">
+                    <div class="font-semibold">2. Backend API</div>
+                    <div class="text-sm opacity-90">Node.js + Express</div>
+                </button>
+                
+                <button onclick="selectTemplate(2)" class="template-btn bg-gradient-to-r from-purple-500 to-purple-600 text-white p-4 rounded-lg hover:from-purple-600 hover:to-purple-700 transition-all duration-300 text-left">
+                    <div class="font-semibold">3. Ứng dụng Mobile</div>
+                    <div class="text-sm opacity-90">Flutter + SQLite</div>
+                </button>
+                
+                <button onclick="selectTemplate(3)" class="template-btn bg-gradient-to-r from-red-500 to-red-600 text-white p-4 rounded-lg hover:from-red-600 hover:to-red-700 transition-all duration-300 text-left">
+                    <div class="font-semibold">4. Database Design</div>
+                    <div class="text-sm opacity-90">MySQL + Schema</div>
+                </button>
+                
+                <button onclick="selectTemplate(4)" class="template-btn bg-gradient-to-r from-yellow-500 to-yellow-600 text-white p-4 rounded-lg hover:from-yellow-600 hover:to-yellow-700 transition-all duration-300 text-left">
+                    <div class="font-semibold">5. Ứng dụng AI</div>
+                    <div class="text-sm opacity-90">Python + HuggingFace</div>
+                </button>
+                
+                <button onclick="selectTemplate(5)" class="template-btn bg-gradient-to-r from-indigo-500 to-indigo-600 text-white p-4 rounded-lg hover:from-indigo-600 hover:to-indigo-700 transition-all duration-300 text-left">
+                    <div class="font-semibold">6. Website Svelte</div>
+                    <div class="text-sm opacity-90">SvelteKit + JSON</div>
+                </button>
+                
+                <button onclick="selectTemplate(6)" class="template-btn bg-gradient-to-r from-pink-500 to-pink-600 text-white p-4 rounded-lg hover:from-pink-600 hover:to-pink-700 transition-all duration-300 text-left">
+                    <div class="font-semibold">7. UI/UX Design</div>
+                    <div class="text-sm opacity-90">HTML + Tailwind</div>
+                </button>
+                
+                <button onclick="selectTemplate(7)" class="template-btn bg-gradient-to-r from-teal-500 to-teal-600 text-white p-4 rounded-lg hover:from-teal-600 hover:to-teal-700 transition-all duration-300 text-left">
+                    <div class="font-semibold">8. Desktop App</div>
+                    <div class="text-sm opacity-90">Python + Tkinter</div>
+                </button>
+                
+                <button onclick="selectTemplate(8)" class="template-btn bg-gradient-to-r from-orange-500 to-orange-600 text-white p-4 rounded-lg hover:from-orange-600 hover:to-orange-700 transition-all duration-300 text-left">
+                    <div class="font-semibold">9. Fullstack MERN</div>
+                    <div class="text-sm opacity-90">React + Node + MongoDB</div>
+                </button>
+                
+                <button onclick="selectTemplate(9)" class="template-btn bg-gradient-to-r from-gray-600 to-gray-700 text-white p-4 rounded-lg hover:from-gray-700 hover:to-gray-800 transition-all duration-300 text-left">
+                    <div class="font-semibold">10. Tự động hóa</div>
+                    <div class="text-sm opacity-90">Python Automation</div>
+                </button>
+            </div>
+        </div>
+
+        <!-- Generated Prompt Display -->
+        <div class="bg-white rounded-xl shadow-lg p-6">
+            <div class="flex justify-between items-center mb-4">
+                <h2 class="text-2xl font-bold text-gray-800">📝 Prompt Được Tạo</h2>
+                <button onclick="copyPrompt()" id="copyBtn" class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-lg transition-colors duration-300 flex items-center">
+                    <span class="mr-2">📋</span> Sao chép
+                </button>
+            </div>
+            
+            <div id="promptOutput" class="bg-gray-50 p-6 rounded-lg border-2 border-dashed border-gray-300 min-h-32">
+                <p class="text-gray-500 text-center">Chọn một mẫu prompt ở trên để bắt đầu</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const templates = [
+            {
+                title: "Tạo ứng dụng web cơ bản",
+                content: `Vai trò: Lập trình viên web fullstack 20 năm kinh nghiệm.
+Ngữ cảnh: Xây dựng web Toán học cho học sinh lớp 10.
+Nhiệm vụ: Tạo code React + Tailwind hiển thị trang quiz 10 câu, có đồng hồ đếm ngược.
+Ràng buộc: Thời gian làm bài 5 phút, xuất kết quả ra file CSV.
+Đầu ra: Code React hoàn chỉnh, có chú thích.`
+            },
+            {
+                title: "Backend API",
+                content: `Vai trò: Lập trình viên backend Node.js.
+Ngữ cảnh: Hệ thống quản lý học sinh.
+Nhiệm vụ: Viết REST API với Express gồm 3 endpoint: GET /students, POST /students, PUT /students/:id.
+Ràng buộc: Dữ liệu mẫu lưu trong MongoDB.
+Đầu ra: Code Node.js chạy được, có chú thích tiếng Việt.`
+            },
+            {
+                title: "Ứng dụng Mobile",
+                content: `Vai trò: Lập trình viên Flutter.
+Ngữ cảnh: App ghi chú Toán học cho học sinh.
+Nhiệm vụ: Tạo giao diện có form nhập công thức + lưu công thức vào SQLite.
+Ràng buộc: Giao diện đơn giản, có 2 màn hình: Danh sách & Chi tiết.
+Đầu ra: Code Flutter hoàn chỉnh.`
+            },
+            {
+                title: "Triển khai Database",
+                content: `Vai trò: Kỹ sư Database.
+Ngữ cảnh: Hệ thống quản lý lớp học.
+Nhiệm vụ: Thiết kế CSDL MySQL với bảng Students, Classes, Scores.
+Ràng buộc: Mỗi bảng có khóa chính, ràng buộc ngoại.
+Đầu ra: Script SQL CREATE TABLE.`
+            },
+            {
+                title: "Ứng dụng AI",
+                content: `Vai trò: Lập trình viên AI Python.
+Ngữ cảnh: Tạo chatbot hỗ trợ giải Toán.
+Nhiệm vụ: Viết code Python dùng HuggingFace Transformers để sinh lời giải toán đơn giản.
+Ràng buộc: Model nhỏ (distilGPT2), phải có input/output mẫu.
+Đầu ra: Code Python có chú thích tiếng Việt.`
+            },
+            {
+                title: "Website động với Svelte",
+                content: `Vai trò: Lập trình viên Svelte.
+Ngữ cảnh: Website Toán vui.
+Nhiệm vụ: Tạo trang có danh sách bài tập, khi bấm "Xem đáp án" thì hiển thị kết quả.
+Ràng buộc: Sử dụng SvelteKit, dữ liệu từ file JSON.
+Đầu ra: Code Svelte hoàn chỉnh.`
+            },
+            {
+                title: "UI/UX Design",
+                content: `Vai trò: Frontend Developer chuyên về UI/UX.
+Ngữ cảnh: Website quản lý lớp học.
+Nhiệm vụ: Thiết kế giao diện Dashboard gồm: sidebar menu, bảng điểm, thông báo mới.
+Ràng buộc: Dùng Tailwind, responsive trên mobile.
+Đầu ra: Code HTML + Tailwind.`
+            },
+            {
+                title: "Ứng dụng Desktop",
+                content: `Vai trò: Lập trình viên Python.
+Ngữ cảnh: App quản lý điểm học sinh trên Desktop.
+Nhiệm vụ: Tạo ứng dụng Tkinter nhập điểm, lưu vào file Excel.
+Ràng buộc: Có nút "Xuất Excel", giao diện tối giản.
+Đầu ra: Code Python hoàn chỉnh.`
+            },
+            {
+                title: "Fullstack App",
+                content: `Vai trò: Lập trình viên fullstack MERN.
+Ngữ cảnh: App quản lý quiz online.
+Nhiệm vụ: Viết frontend React + backend Node.js + MongoDB.
+Ràng buộc: Có chức năng đăng nhập, tạo quiz, lưu kết quả.
+Đầu ra: Code frontend + backend + file hướng dẫn chạy.`
+            },
+            {
+                title: "Tự động hóa",
+                content: `Vai trò: Chuyên gia Python Automation.
+Ngữ cảnh: Giáo viên muốn tạo slide từ nội dung text.
+Nhiệm vụ: Viết code Python dùng python-pptx tạo 5 slide, mỗi slide có tiêu đề và nội dung.
+Ràng buộc: Có chú thích rõ ràng.
+Đầu ra: Code Python hoàn chỉnh.`
+            }
+        ];
+
+        function selectTemplate(index) {
+            const template = templates[index];
+            const output = document.getElementById('promptOutput');
+            
+            // Remove active class from all buttons
+            document.querySelectorAll('.template-btn').forEach(btn => {
+                btn.classList.remove('ring-4', 'ring-blue-300');
+            });
+            
+            // Add active class to selected button
+            document.querySelectorAll('.template-btn')[index].classList.add('ring-4', 'ring-blue-300');
+            
+            output.innerHTML = `
+                <div class="mb-4">
+                    <h3 class="text-lg font-semibold text-gray-800 mb-3">${template.title}</h3>
+                    <div class="bg-white p-4 rounded-lg border border-gray-200">
+                        <pre class="whitespace-pre-wrap text-gray-700 font-mono text-sm leading-relaxed">${template.content}</pre>
+                    </div>
+                </div>
+            `;
+        }
+
+        function copyPrompt() {
+            const output = document.getElementById('promptOutput');
+            const text = output.querySelector('pre')?.textContent;
+            
+            if (text) {
+                navigator.clipboard.writeText(text).then(() => {
+                    const btn = document.getElementById('copyBtn');
+                    const originalText = btn.innerHTML;
+                    btn.innerHTML = '<span class="mr-2">✅</span> Đã sao chép!';
+                    btn.classList.remove('bg-blue-500', 'hover:bg-blue-600');
+                    btn.classList.add('bg-green-500');
+                    
+                    setTimeout(() => {
+                        btn.innerHTML = originalText;
+                        btn.classList.remove('bg-green-500');
+                        btn.classList.add('bg-blue-500', 'hover:bg-blue-600');
+                    }, 2000);
+                });
+            } else {
+                alert('Vui lòng chọn một mẫu prompt trước!');
+            }
+        }
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'975cb62e922dfe19',t:'MTc1NjMwOTY5MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
